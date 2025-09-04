@@ -1,0 +1,86 @@
+.imagem{
+    width: 15%;
+    height: 50%;
+    border: 10px solid black;
+    
+}
+h3{
+    color: black;
+ 
+}
+h1{
+    color: black;
+    
+}nav{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}nav ul li{
+    display: inline;
+    margin-right: 20px;
+}nav ul li a{
+    color: white;
+    text-decoration: none;
+} header{
+    background-color: white;
+}nav ul li a:hover{
+    color: rgb(112, 112, 112);
+}
+img:hover{
+    transform: rotate(3660000000000000000000000000deg);
+    transition:  transform 50.0s ease;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+    
+}
+.cards {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 1rem;
+    padding: 1rem;
+    width: 15rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+}
+.cards i{
+    font-size: 1;
+}
+.fa-html5 {
+    color: #f34718;
+    font-size: 4rem;
+}
+.fa-css3-alt {
+    color: #264de4;
+    font-size: 4rem;
+}
+.fa-js {
+    color: #f0db4f;
+    font-size: 4rem;
+}
+.fa-react {
+    color: #61dbfb;
+    font-size: 4rem;
+}
+.fa-node-js {
+    color: #68a063;
+    font-size: 4rem;
+}
+.fa-database {
+    color: #336791;
+    font-size: 4rem;
+    }
